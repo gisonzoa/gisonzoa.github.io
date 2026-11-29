@@ -139,8 +139,8 @@ https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/playlist.m3u8
 http://travelbitsy.com:8080/live/BluesTV/3826498142/47180.m3u8
 #EXTINF:-1 tvg-id="RedlightHD.nl" tvg-logo="https://i.imgur.com/g0QF5IG.png" group-title="XXX",Redlight HD (720p)
 http://travelbitsy.com:8080/live/BluesTV/3826498142/47174.m3u8
-
-
+#EXTINF:-1 tvg-id="Silk.ru" tvg-logo="https://i.imgur.com/pbLpTrt.png" group-title="XXX",Silk (1080p) [Geo-blocked]
+https://raw.githubusercontent.com/gisonzoa/iptv-free1/refs/heads/main/index.m3u8
 
 
 
