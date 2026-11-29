@@ -31,13 +31,13 @@ There are several versions of playlists that differ in the way they are grouped.
 Playlist includes all known channels except adult channels.
 
 ```
-https://bit.ly/iptv-github-free-index-m3u
+https://gisonzoa.github.io/iptv-github-free/index.m3u
 ```
 
 And here is the full version:
 
 ```
-https://bit.ly/iptv-github-free-index-nsfw-m3u
+https://gisonzoa.github.io/iptv-github-free/index.nsfw.m3u
 ```
 
 ### Grouped by category
