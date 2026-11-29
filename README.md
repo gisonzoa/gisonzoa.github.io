@@ -20,7 +20,7 @@ Collection of publicly available IPTV (Internet Protocol television) channels fr
 
 Simply insert one of the links below into [any video player](https://github.com/iptv-org/awesome-iptv#apps) that supports live streaming and press _Open_.
 
-![VLC Network Panel]()
+![VLC Network Panel](https://github.com/gisonzoa/iptv-free1/blob/main/Screenshot_20261129_135149_org_videolan_vlc_SecondaryActivity.jpg)
 
 ## Playlists
 
@@ -425,7 +425,7 @@ Collection of publicly available IPTV (Internet Protocol television) channels fr
 
 Simply insert one of the links below into [any video player](https://github.com/iptv-org/awesome-iptv#apps) that supports live streaming and press _Open_.
 
-![VLC Network Panel](https://github.com/iptv-org/iptv/raw/master/.readme/preview.png)
+![VLC Network Panel](https://github.com/gisonzoa/iptv-free1/blob/main/Screenshot_20261129_135149_org_videolan_vlc_SecondaryActivity.jpg)
 
 ## Playlists
 
@@ -436,13 +436,13 @@ There are several versions of playlists that differ in the way they are grouped.
 Playlist includes all known channels except adult channels.
 
 ```
-https://iptv-org.github.io/iptv/index.m3u
+https://bit.ly/iptv-github-free-index-m3u
 ```
 
 And here is the full version:
 
 ```
-https://iptv-org.github.io/iptv/index.nsfw.m3u
+https://bit.ly/iptv-github-free-index-nsfw-m3u
 ```
 
 ### Grouped by category
