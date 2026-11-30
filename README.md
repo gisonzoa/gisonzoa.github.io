@@ -220,7 +220,7 @@ Simply insert one of the links below into [any video player
 that ](supports live streaming and press _Open_.
 
 ![VLC Network Panel](https://github.com/iptv-org/)
-https://raw.githubusercontent.com/gisonzoa/iptv-github-free/refs/heads/master1/Screenshot_20261129_205256.jpg
+https://raw.githubusercontent.com/gisonzoa/gisonzoa.github.io/refs/heads/master1/Screenshot_20261130_135609.jpg
 
 ## Playlists
 
@@ -231,13 +231,13 @@ There are several versions of playlists that differ in the way they are grouped.
 Playlist includes all known channels except adult channels.
 
 ```
-https://gisonzoa.github.io/iptv-github-free/iptv/index.m3u
+https://gisonzoa.github.io/iptv/index.m3u
 ```
 
 And here is the full version:
 
 ```
-https://gisonzoa.github.io/iptv-github-free/iptv/index.nsfw.m3u
+https://gisonzoa.github.io/iptv/index.nsfw.m3u
 ```
 
 ### Grouped by category
