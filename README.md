@@ -86,11 +86,9 @@ Same thing, but split up into separate files:
     <tr><td>Shop</td><td align="right">73</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/shop.m3u</code></td></tr>
     <tr><td>Sports</td><td align="right">203</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/sports.m3u</code></td></tr>
     <tr><td>Travel</td><td align="right">26</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/travel.m3u</code></td></tr>
-    <tr><td>Weather</td><td align="right">13</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/weather.m3u</code></td></tr>
-    
-    align="right">13</td><td nowrap><code>https://gisonzoa.github.io/iptv/categories/xxx.m3u</code></td></tr>
-    <tr><td>Undefined</td><td 
-                            align="right">5295</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/undefined.m3u</code></td></tr>
+    <tr><td>Weather</td><td align="right">13</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/weather.m3u</code></td></tr> 
+    align="right">68</td><td nowrap><code>https://gisonzoa.github.io/iptv/categories/xxx.m3u</code></td></tr>
+ <tr><td>xxx</td><td                      align="right">5295</td><td nowrap> <code>https://iptv-org.github.io/iptv/categories/undefined.m3u</code></td></tr>
   </tbody>
 </table>
 
