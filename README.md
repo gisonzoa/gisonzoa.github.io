@@ -427,7 +427,7 @@ Collection of publicly available IPTV (Internet Protocol television) channels fr
 
 Simply insert one of the links below into [any video player](https://github.com/iptv-org/awesome-iptv#apps) that supports live streaming and press _Open_.
 
-![VLC Network Panel](https://github.com/gisonzoa/iptv-free1/blob/main/Screenshot_20261129_135149_org_videolan_vlc_SecondaryActivity.jpg)
+![VLC Network Panel](https://raw.githubusercontent.com/gisonzoa/iptv-github-free/refs/heads/master1/Screenshot_20261129_205256.jpg)
 
 ## Playlists
 
