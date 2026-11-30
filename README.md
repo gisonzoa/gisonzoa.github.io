@@ -37,7 +37,7 @@ https://gisonzoa.github.io/iptv/index.nsfw.m3u
 And here is the full version:
 
 ```
-https://gisonzoa.github.io/iptv-github-free/iptv/index.m3u
+https://gisonzoa.github.io/iptv/index.m3u
 ```
 
 ### Grouped by category
