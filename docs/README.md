@@ -20,7 +20,7 @@ Collection of publicly available IPTV (Internet Protocol television) channels fr
 
 Simply insert one of the links below into [any video player](https://github.com/iptv-org/awesome-iptv#apps) that supports live streaming and press _Open_.
 
-![VLC Network Panel](https://raw.githubusercontent.com/gisonzoa/iptv-github-free/refs/heads/master1/Screenshot_20261129_205256.jpg)
+![VLC Network Panel](https://raw.githubusercontent.com/gisonzoa/gisonzoa.github.io/refs/heads/master1/Screenshot_20261130_135609.jpg)
 
 ## Playlists
 
@@ -70,9 +70,9 @@ Same thing, but split up into separate files:
     <tr><td>Documentary</td><td align="right">59</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/documentary.m3u</code></td></tr>
     <tr><td>Education</td><td align="right">104</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/education.m3u</code></td></tr>
     <tr><td>Entertainment</td><td align="right">355</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/entertainment.m3u</code></td></tr>
-    <tr><td>Family</td><td align="right">40</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/family.m3u</code></td></tr>
+    <tr><td>Family</td><td align="right">39</td><td nowrap><code>https://gisonzoa.github.io/iptv/categories/family.m3u</code></td></tr>
     <tr><td>General</td><td align="right">1176</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/general.m3u</code></td></tr>
-    <tr><td>Kids</td><td align="right">188</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/kids.m3u</code></td></tr>
+    <tr><td>Kids</td><td align="right">345</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/kids.m3u</code></td></tr>
     <tr><td>Legislative</td><td align="right">171</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/legislative.m3u</code></td></tr>
     <tr><td>Lifestyle</td><td align="right">78</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/lifestyle.m3u</code></td></tr>
     <tr><td>Movies</td><td align="right">252</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/movies.m3u</code></td></tr>
@@ -219,8 +219,8 @@ Collection of publicly available IPTV (Internet Protocol television) channels fr
 Simply insert one of the links below into [any video player
 that ](supports live streaming and press _Open_.
 
-![VLC Network Panel](https://github.com/iptv-org/)
-https://raw.githubusercontent.com/gisonzoa/iptv-github-free/refs/heads/master1/Screenshot_20261129_205256.jpg
+![VLC Network Panel](https://raw.githubusercontent.com/gisonzoa/gisonzoa.github.io/refs/heads/master1/Screenshot_20261130_135609.jpg)
+
 
 ## Playlists
 
@@ -231,13 +231,13 @@ There are several versions of playlists that differ in the way they are grouped.
 Playlist includes all known channels except adult channels.
 
 ```
-https://gisonzoa.github.io/iptv-github-free/iptv/index.m3u
+https://gisonzoa.github.io/iptv/index.m3u
 ```
 
 And here is the full version:
 
 ```
-https://gisonzoa.github.io/iptv-github-free/iptv/index.nsfw.m3u
+https://gisonzoa.github.io/iptv/index.nsfw.m3u
 ```
 
 ### Grouped by category
@@ -287,7 +287,7 @@ Same thing, but split up into separate files:
     <tr><td>Sports</td><td align="right">203</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/sports.m3u</code></td></tr>
     <tr><td>Travel</td><td align="right">26</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/travel.m3u</code></td></tr>
     <tr><td>Weather</td><td align="right">13</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/weather.m3u</code></td></tr>
-    <tr><td>XXX</td><td align="right">56</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/xxx.m3u</code></td></tr>
+    <tr><td>XXX</td><td align="right">68</td><td nowrap><code>https://gisonzoa.github.io/iptv/iptv/categories/xxx.m3u</code></td></tr>
     <tr><td>Undefined</td><td align="right">5295</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/undefined.m3u</code></td></tr>
   </tbody>
 </table>
