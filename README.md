@@ -599,12 +599,10 @@ Same thing, but split up into separate files:
     <tr><td align="left">Spanish</td><td align="right">1868</td><td align="left" nowrap><code>https://gisonzoa.github.io/iptv-github-free/iptv/languages/spa.m3u</code></td></tr>
     <tr><td align="left">Mongolian</td><td align="right">20</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/mon.m3u</code></td></tr>
     <tr><td align="left">Spanish</td><td align="right">1868</td><td align="left" nowrap>             <code>https://gisonzoa.github.io/iptv/languages/spa.m3u</code></td>
-    </tr>align="left">Montenegrin</td><td align="right">1</td><td                        align="left">Nepali</td><td align="right">7</td><td     
-    align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/nep.m3u</code></td></tr>
-    <tr><td align="left">Norwegian</td><td align="right">8</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/nor.m3u</code></td></tr>
+    </tr>align="left">Montenegrin</td>     <tr><td align="left">Panjabi</td><td align="right"                                       >25</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/pan.m3u</code></td></tr>
+   <tr><td align="left">Swahili</td><td align="right">15</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/swa.m3u</code></td></tr>
     <tr><td align="left">Norwegian Bokmål</td><td align="right">1</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/nob.m3u</code></td></tr>
     <tr><td align="left">Oriya (macrolanguage)</td><td align="right">8</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/ori.m3u</code></td></tr>
-    <tr><td align="left">Panjabi</td><td align="right"
-                                       >25</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/pan.m3u</code></td></tr>
+    <tr><td align="left">Panjabi</td><td align="right"                                       >25</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/pan.m3u</code></td></tr>
     <tr><td align="left">Papiamento</td><td             align="right">8</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/pap.m3u</code></td></tr>
     <tr><td align="left">Parsi-Dari</td><td align="right">2</td><td ali              
