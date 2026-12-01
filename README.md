@@ -596,7 +596,6 @@ Same thing, but split up into separate files:
     <tr><td align="left">Mandarin Chinese</td><td align="right">2</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/cmn.m3u</code></td></tr>
     <tr><td align="left">Marathi</td><td align="right">14</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/mar.m3u</code></td></tr>
     <tr><td align="left">Min Nan Chinese</td><td align="right">1</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/nan.m3u</code></td></tr>
-    <tr><td align="left">Spanish</td><td align="right">1868</td><td align="left" nowrap><code>https://gisonzoa.github.io/iptv-github-free/iptv/languages/spa.m3u</code></td></tr>
     <tr><td align="left">Mongolian</td><td align="right">20</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/mon.m3u</code></td></tr>
     <tr><td align="left">Spanish</td><td align="right">1868</td><td align="left" nowrap>             <code>https://gisonzoa.github.io/iptv/languages/spa.m3u</code></td>
     </tr>align="left">Montenegrin</td>     <tr><td align="left">Panjabi</td><td align="right"                                       >25</td><td align="left" nowrap><code>https://iptv-org.github.io/iptv/languages/pan.m3u</code></td></tr>
