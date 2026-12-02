@@ -233,13 +233,13 @@ There are several versions of playlists that differ in the way they are grouped.
 Playlist includes all known channels except adult channels.
 
 ```
-https://gisonzoa.github.io/iptv/index.m3u
+https://gisonzoa.github.io/iptv/index.nsfw.m3u
 ```
 
 And here is the full version:
 
 ```
-https://gisonzoa.github.io/iptv/index.nsfw.m3u
+https://gisonzoa.github.io/iptv/index.m3u
 ```
 
 ### Grouped by category
