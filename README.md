@@ -49,7 +49,7 @@ https://gisonzoa.github.io/iptv/index.m3u
 Playlist in which each channel has its _category_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.category.m3u
+https://gisonzoa.github.io/iptv/index.category.m3u
 ```
 
 Same thing, but split up into separate files:
