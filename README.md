@@ -251,7 +251,7 @@ https://gisonzoa.github.io/iptv/index.nsfw.m3u
 Playlist in which each channel has its _category_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.category.m3u
+https://gisonzoa.github.io/iptv/index.category.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -289,7 +289,7 @@ Same thing, but split up into separate files:
     <tr><td>Sports</td><td align="right">203</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/sports.m3u</code></td></tr>
     <tr><td>Travel</td><td align="right">26</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/travel.m3u</code></td></tr>
     <tr><td>Weather</td><td align="right">13</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/weather.m3u</code></td></tr>
-    <tr><td>XXX</td><td align="right">68</td><td nowrap><code>https://gisonzoa.github.io/iptv/iptv/categories/xxx.m3u</code></td></tr>
+    <tr><td>XXX</td><td align="right">68</td><td nowrap><code>https://gisonzoa.github.io/iptv/categories/xxx.m3u</code></td></tr>
     <tr><td>Undefined</td><td align="right">5295</td><td nowrap><code>https://iptv-org.github.io/iptv/categories/undefined.m3u</code></td></tr>
   </tbody>
 </table>
