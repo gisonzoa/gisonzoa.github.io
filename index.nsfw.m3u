@@ -1591,6 +1591,8 @@ https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
 http://103.58.160.157:8278/720-ANTV/playlist.m3u8
 #EXTINF:-1 tvg-id="ANTV.ve@SD" tvg-logo="https://i.imgur.com/Qm88HT0.png" group-title="Legislative",ANTV (Venezuela) (720p)
 http://181.78.8.199:8000/play/a0fo/index.m3u8
+#EXTINF:-1 tvg-id="VenezolanadeTelevision.ve@SD" tvg-logo="https://i.imgur.com/FeRTDqz.png" group-title="Legislative",Venezolana de Television (1080p)
+http://200.59.191.177:8000/play/a0l5/index.m3u8
 #EXTINF:-1 tvg-id="AnwarTV2.iq@SD" tvg-logo="https://i.imgur.com/yHZXPcn.png" http-referrer="https://odysee.com/" group-title="News",Anwar TV2 (720p)
 #EXTVLCOPT:http-referrer=https://odysee.com/
 https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
@@ -3729,8 +3731,8 @@ http://179.1.196.222:9000/play/a02y/index.m3u8
 #EXTINF:-1 tvg-id="CanalInstitucional.co@SD" tvg-logo="https://i.imgur.com/hqfQVrU.png" group-title="General",Canal Institucional (1080p)
 #EXTINF:-1 tvg-id="CanalIPe.pe@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Logo_Canal_IPe_2024.png/960px-Logo_Canal_IPe_2024.png" group-title="Family",Canal IPe (720p)
 http://187.102.210.46/IPE/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryFamilia.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/64/Discovery_Familia_Logo_%282022%29.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="Family",Discovery Familia (1080p)
-http://espartanos.live/live/12user1506/123456/430209.m3u8
+#EXTINF:-1 tvg-id="DiscoveryFamilia.us@SD" tvg-logo=".https://upload.wikimedia.org/wikipedia/commons/6/64/Discovery_Familia_Logo_%282022%29.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Family",Discovery Familia (1080p)
+http://travelbitsy.com:8080/live/BluesTV/3826498142/50691.m3u8
 #EXTINF:-1 tvg-id="CanalISB.cl@SD" tvg-logo="https://i.imgur.com/cQ4ggTw.png" group-title="Religious",Canal ISB (720p)
 https://unlimited1-us.dps.live/isb/isb.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalLatino54.cl@SD" tvg-logo="https://i.imgur.com/mKUQoX7.png" group-title="Undefined",Canal Latino 54 (360p)
@@ -6372,9 +6374,9 @@ https://vps122407.serveur-vps.net/hls/drtv.m3u8
 #EXTINF:-1 tvg-id="DryBarComedyPlus.us@SD" tvg-logo="https://i.imgur.com/3N2C60N.png" group-title="Comedy",Dry Bar Comedy+ (720p)
 https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DSports2.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png" group-title="Sports",DSports 2 (1080p)
-http://187.102.208.209:8000/play/a0bq/index.m3u8
+https://playstreaming.net/live/Victoria2000/Victoria2000/592038.m3u8
 #EXTINF:-1 tvg-id="DSports.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Sports",DSports (1080p)
-http://38.187.7.252:8000/play/a03d/index.m3u8
+https://playstreaming.net/live/Victoria2000/Victoria2000/592036.m3u8
 #EXTINF:-1 tvg-id="DSTV.bg@SD" tvg-logo="https://i.imgur.com/YMgzzkf.png" group-title="Music",DSTV (Bulgaria) (614p) [Not 24/7]
 http://46.249.95.140:8081/hls/data.m3u8
 #EXTINF:-1 tvg-id="DSTV.hu@SD" tvg-logo="https://i.imgur.com/xKJoN8L.png" group-title="General",DSTV (Hungary) (720p)
@@ -24312,7 +24314,8 @@ https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:-1 tvg-id="ZweiMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/RbdpCNf.png" group-title="Music",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
-1 tvg-id="AdultIPTVnetAnal.us" tvg-logo="https://i.imgur.com/cqKFF8A.png" group-title="XXX",AdultIPTV.net Anal (720p)
+#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
+tvg-id="AdultIPTVnetAnal.us" tvg-logo="https://i.imgur.com/cqKFF8A.png" group-title="XXX",AdultIPTV.net Anal (720p)
 https://cdn.adultiptv.net/anal.m3u8
 #EXTINF:-1 tvg-id="AdultIPTVnetAnal.us" tvg-logo="https://i.imgur.com/cqKFF8A.png" group-title="XXX",AdultIPTV.net Anal (720p)
 https://cdn.adultiptv.net/anal.m3u8
@@ -24405,38 +24408,53 @@ https://cdn.adultiptv.net/teen.m3u8
 #EXTINF:-1 tvg-id="AdultIPTVnetThreesome.us" tvg-logo="https://i.imgur.com/cqKFF8A.png" group-title="XXX",AdultIPTV.net Threesome (720p)
 https://cdn.adultiptv.net/threesome.m3u8
 #EXTINF:-1 tvg-id="Venus.ar" tvg-logo="https://i.imgur.com/4LFXPMk.png" group-title="XXX",Venus (1080p)
-http://acxme33.com/live/diegolander1/3456k9871/276479.m3u8
-#EXTINF:-1 tvg-id="PlayboyTVLatinAmerica.us"            tvg-logo="https://i.imgur.com/clpxgYh.png" group-title="XXX",Playboy TV Latin America (1080p)
-http://acxme33.com/live/diegolander1/3456k9871/83286.m3u8
-#EXTINF:-1  tvg-id="Sextreme.br" tvg-logo="https://i.imgur.com/jWsW2Rd.png" group-title="XXX",Sextreme (1080p)
-http://acxme33.com/live/diegolander1/3456k9871/140651.m3u8
-#EXTINF:-1 tvg-id="BrazzersTVEurope.us" tvg-logo="https://i.imgur.com/95nP0Pb.png" group-title="XXX",Brazzers TV Europa (1080p)
-https://cdn.adultiptv.net/pornstar.m3u8
+http://gcdn.zip/live/995210990/721086/337070.m3u8
+#EXTINF:-1 tvg-id="PlayboyTVLatinAmerica.us" tvg-logo="https://i.imgur.com/clpxgYh.png" group-title="XXX",Playboy TV Latin America (1080p)
+http://gcdn.zip/live/995210990/721086/276859.m3u8
+#EXTINF:-1 tvg-id="Sextreme.br" tvg-logo="https://i.imgur.com/jWsW2Rd.png" group-title="XXX",Sextreme (1080p)
+http://gcdn.zip/live/995210990/721086/337059.m3u8
+#EXTINF:-1 tvg-id="BrazzersTVEurope.us" tvg-logo="https://i.imgur.com/95nP0Pb.png" group-title="XXX",Brazzers TV Europe (1080p)
+http://gcdn.zip/live/995210990/721086/276917.m3u8
 #EXTINF:-1 tvg-id="Sexprive.br" tvg-logo="https://i.imgur.com/irp3iLP.png" group-title="XXX",Sexprive (1080p)
-http://acxme33.com/live/diegolander1/3456k9871/83283.m3u8
+http://gcdn.zip/live/995210990/721086/337066.m3u8
 #EXTINF:-1 tvg-id="SexyHot.br" tvg-logo="https://i.imgur.com/Fs8xVoY.png" group-title="XXX",Sexy Hot (1080p)
-http://acxme33.com/live/diegolander1/3456k9871/147754.m3u
+http://gcdn.zip/live/995210990/721086/337061.m3u8
 #EXTINF:-1 tvg-id="VividTouch.uk" tvg-logo="https://i.imgur.com/F1754wZ.png" group-title="XXX",Vivid Touch (1080p)
-http://brtt.foo/live/weligton830/weligton831/276885.m3u8
+http://gcdn.zip/live/995210990/721086/276885.m3u8
+#EXTINF:-1 tvg-id="VividRedHD.us" tvg-logo="https://i.imgur.com/RzKXbIc.png" group-title="XXX",Vivid Red HD (1080p)
+http://travelbitsy.com:8080/live/BluesTV/3826498142/47168.m3u8
 #EXTINF:-1 tvg-id="VividTVEurope.uk" tvg-logo="https://i.imgur.com/gCTGykX.png" group-title="XXX",Vivid TV Europe (1080p)
-http://brtt.foo/live/weligton830/weligton831/276849.m3u8
-#EXTINF:-1 tvg-id="HustlerHD.nl" tvg-logo="https://i.imgur.com/2yt8MAA.png" group-title="XXX", Private TV (1080p)
-http://acxme33.com/live/diegolander1/3456k9871/147754.m3u8
-#EXTINF:-1 tvg-id="PrivateTV.nl" tvg-logo="https://i.imgur.com/41Ej2io.png group-title="XXX",Hustler HD (1080p/
-http://acxme33.com/live/diegolander1/3456k9871/147754.m3u
-#EXTINF:-1 tvg-id="HustlerTVEurope.nl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/HustlerTV.svg/960px-HustlerTV.svg.png group-title="XXX",Hustler HD (1080p)
-http://acxme33.com/live/diegolander1/3456k9871/147754.m3u8
-#EXTINF:-1 tvg-id="BlueHustler.nl" tvg-logo="https://i.imgur.com/G1YaX0Q.png group-title="XXX",BlueHustler.nl (1080p)
-http://brtt.foo/live/weligton830/weligton831/276918.m3u8
-#EXTINF:-1 tvg-id="EroX.nl" tvg-logo="https://i.imgur.com/B9Fz9Yr.png group-title="XXX",BlueHustler.nl (1080p)
-http://brtt.foo/live/weligton830/weligton831/276903.m3u8
-#EXTINF:-1 tvg-id="EroXXX.nl" tvg-logo=https://i.imgur.com/sc11PtR.png"group-title="XXX",EroXXX (1080p)
-http://brtt.foo/live/weligton830/weligton831/276912.m3u
-
+http://gcdn.zip/live/995210990/721086/276849.m3u8
+#EXTINF:-1 tvg-id="HustlerHD.nl" tvg-logo="https://i.imgur.com/41Ej2io.png" group-title="XXX",Hustler HD (1080p)
+http://travelbitsy.com:8080/live/BluesTV/3826498142/47169.m3u8
+#EXTINF:-1 tvg-id="PrivateTV.nl" tvg-logo="https://i.imgur.com/2yt8MAA.png" group-title="XXX",PrivateTV (1080p)
+http://gcdn.zip/live/995210990/721086/276891.m3u8
+#EXTINF:-1 tvg-id="HustlerTVEurope.nl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/HustlerTV.svg/960px-HustlerTV.svg.png" group-title="XXX",Hustler TV (1080p)
+http://gcdn.zip/live/995210990/721086/276898.m3u8
+#EXTINF:-1 tvg-id="BlueHustler.nl" tvg-logo="https://i.imgur.com/G1YaX0Q.png" group-title="XXX",Blue Hustler (1080p)
+http://gcdn.zip/live/995210990/721086/276918.m3u8
+#EXTINF:-1 tvg-id="EroX.nl" tvg-logo="https://i.imgur.com/B9Fz9Yr.png" group-title="XXX",EroX (1080p)
+http://travelbitsy.com:8080/live/BluesTV/3826498142/47171.m3u8
+#EXTINF:-1 tvg-id="EroXXX.nl" tvg-logo=https://i.imgur.com/sc11PtR.png" group-title="XXX",EroXXX (1080p)
+http://gcdn.zip/live/995210990/721086/276903.m3u8
 #EXTINF:-1 tvg-id="DorcelTV.nl" tvg-logo=https://i.imgur.com/RkzyjEd.png"group-title="XXX",Dorcel TV (1080p)
-http://brtt.foo/live/weligton830/weligton831/276913.m3u8
+http://gcdn.zip/live/995210990/721086/276914.m3u8
 #EXTINF:-1 tvg-id="DorcelXXX.nl" tvg-logo=https://i.imgur.com/ZwMZEKZ.png"group-title="XXX",Dorcel XXX (1080p)
-http://brtt.foo/live/weligton830/weligton831/276913.m3u8
+http://gcdn.zip/live/995210990/721086/276913.m3u8
+#EXTINF:-1 tvg-id="PenthousePassion.us" tvg-logo=https://mihsignvision.fandom.com/wiki/Penthouse_Passion?file=Penthouse_Passion_%282019-.n.v.%29.png" group-title="XXX",Penthouse Passion (1080p)
+http://gcdn.zip/live/995210990/721086/276860.m3u8
+#EXTINF:-1 tvg-id="PenthouseGold.us" tvg-logo=https://static.wikia.nocookie.net/the-fake-logos-of-the-world/images/9/95/Received_725324871911580.webp" group-title="XXX",Penthouse Gold (1080p)
+http://gcdn.zip/live/995210990/721086/276895.m3u8
+#EXTINF:-1 tvg-id="MiamiTV.us" tvg-logo="https://i.imgur.com/esK4CBZ.png" group-title="XXX",Miami TV (720p)
+https://59ec5453559f0.streamlock.net/LIVE1/smil:88964/playlist.m3u8?PlaylistM3UC
+#EXTINF:-1 tvg-id="JennyLive.us" tvg-logo="https://i.imgur.com/3vsBZI3.png" group-title="XXX",Miami TV Jenny Live (720p) [Not 24/7]
+https://bdc8100df748400cabc7e133824c8ceb.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-jennylive/playlist.m3u8
+#EXTINF:-1 tvg-id="MiamiTVMexico.us" tvg-logo="https://i.imgur.com/MpQtdTb.png" group-title="XXX",Miami TV Mexico (1080p)
+https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/playlist.m3u8
+#EXTINF:-1 tvg-id="Olala.ru" tvg-logo="https://i.imgur.com/6aOmZs4.png" group-title="XXX",O-la-la! (576p)
+http://travelbitsy.com:8080/live/BluesTV/3826498142/47180.m3u8
+#EXTINF:-1 tvg-id="RedlightHD.nl" tvg-logo="https://i.imgur.com/g0QF5IG.png" group-title="XXX",Redlight HD (720p)
+http://travelbitsy.com:8080/live/BluesTV/3826498142/47174.m3u8
 
 
 
