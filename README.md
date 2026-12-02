@@ -305,7 +305,7 @@ Same thing, but split up into separate files:
 Playlist in which each channel has its _language_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.language.m3u
+https://gisonzoa.github.io/iptv/index.language.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -435,13 +435,13 @@ There are several versions of playlists that differ in the way they are grouped.
 Playlist includes all known channels except adult channels.
 
 ```
-https://bit.ly/iptv-github-free-index-m3u
+https://gisonzoa.github.io/iptv/index.nsfw.m3u
 ```
 
 And here is the full version:
 
 ```
-https://bit.ly/iptv-github-free-index-nsfw-m3u
+https://gisonzoa.github.io/iptv/index.m3u
 
 ```
 
@@ -454,7 +454,7 @@ https://bit.ly/iptv-github-free-index-nsfw-m3u
 Playlist in which each channel has its _category_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.category.m3u
+https://gisonzoa.github.io/iptv/index.category.m3u
 ```
 
 Same thing, but split up into separate files:
