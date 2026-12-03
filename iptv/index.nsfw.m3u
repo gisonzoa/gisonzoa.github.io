@@ -4020,7 +4020,7 @@ https://acceso.mediosdecostarica.com:3511/stream/play.m3u8
 #EXTINF:-1 tvg-id="CartoonClassics.pl@FAST" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/3227c06e-333b-4b1b-b657-3e3ab99ebd06-width200-quality90.jpeg" group-title="Animation;Kids",Cartoon Classics (Poland)
 https://daiconnect.com/live/hls/tvup/rk-cartoonclassics/578f4b7eb725168349ec0af81b21d388/index.m3u8
 #EXTINF:-1 tvg-id="SenpaiTV.cl@SD "tvg-logo=".https://i.imgur.com/Z36NjWB.png" group-title="Animation",Senpai TV (1080p)
-http://tr.live.clarovtrcdn.vtrplay.com/senpaitvhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+http://playstreaming.net/live/Victoria2000/Victoria2000/710335.m3u8
 #EXTINF:-1 tvg-id="CartoonClassics.ru@SD" tvg-logo="https://sales.planbkino.tv//b/c/471.png" group-title="Kids",Cartoon Classics (Russia)
 http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 tvg-id="CartoonNetwork.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Animation;Kids",Cartoon Network (Italy)
@@ -24421,7 +24421,7 @@ http://gcdn.zip/live/995210990/721086/276917.m3u8
 http://gcdn.zip/live/995210990/721086/337066.m3u8
 #EXTINF:-1 tvg-id="SexyHot.br" tvg-logo="https://i.imgur.com/Fs8xVoY.png" group-title="XXX",Sexy Hot (1080p)
 http://gcdn.zip/live/995210990/721086/337061.m3u8
-#EXTINF:-1 tvg-id="VividTouch.uk" tvg-logo="https://i.imgur.com/F1754wZ.png" group-title="XXX",Vivid Touch (1080p)
+#EXTINF:-1 tvg-id="VividTouch.uk" tvg-logo="https://i.imgur.com/F1754wZ.png" group-title="XXX",Vivid Touch (720p)
 http://gcdn.zip/live/995210990/721086/276885.m3u8
 #EXTINF:-1 tvg-id="VividRedHD.us" tvg-logo="https://i.imgur.com/RzKXbIc.png" group-title="XXX",Vivid Red HD (1080p)
 http://travelbitsy.com:8080/live/BluesTV/3826498142/47168.m3u8
@@ -24429,9 +24429,9 @@ http://travelbitsy.com:8080/live/BluesTV/3826498142/47168.m3u8
 http://gcdn.zip/live/995210990/721086/276849.m3u8
 #EXTINF:-1 tvg-id="HustlerHD.nl" tvg-logo="https://i.imgur.com/41Ej2io.png" group-title="XXX",Hustler HD (720p)
 http://travelbitsy.com:8080/live/BluesTV/3826498142/47169.m3u8
-#EXTINF:-1 tvg-id="PrivateTV.nl" tvg-logo="https://i.imgur.com/2yt8MAA.png" group-title="XXX",PrivateTV (720p)
+#EXTINF:-1 tvg-id="PrivateTV.nl" tvg-logo="https://i.imgur.com/2yt8MAA.png" group-title="XXX",PrivateTV (1080p)
 http://gcdn.zip/live/995210990/721086/276891.m3u8
-#EXTINF:-1 tvg-id="HustlerTVEurope.nl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/HustlerTV.svg/960px-HustlerTV.svg.png" group-title="XXX",Hustler TV (1080p)
+#EXTINF:-1 tvg-id="HustlerTVEurope.nl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/HustlerTV.svg/960px-HustlerTV.svg.png" group-title="XXX",Hustler TV (720p)
 http://gcdn.zip/live/995210990/721086/276898.m3u8
 #EXTINF:-1 tvg-id="BlueHustler.nl" tvg-logo="https://i.imgur.com/G1YaX0Q.png" group-title="XXX",Blue Hustler (1080p)
 http://gcdn.zip/live/995210990/721086/276918.m3u8
@@ -24439,7 +24439,7 @@ http://gcdn.zip/live/995210990/721086/276918.m3u8
 http://travelbitsy.com:8080/live/BluesTV/3826498142/47171.m3u8
 #EXTINF:-1 tvg-id="EroXXX.nl" tvg-logo=https://i.imgur.com/sc11PtR.png" group-title="XXX",EroXXX (720p)
 http://gcdn.zip/live/995210990/721086/276903.m3u8
-#EXTINF:-1 tvg-id="DorcelTV.nl" tvg-logo=https://i.imgur.com/RkzyjEd.png"group-title="XXX",Dorcel TV (1080p)
+#EXTINF:-1 tvg-id="DorcelTV.nl" tvg-logo=https://i.imgur.com/RkzyjEd.png"group-title="XXX",Dorcel TV (720p)
 http://gcdn.zip/live/995210990/721086/276914.m3u8
 #EXTINF:-1 tvg-id="DorcelXXX.nl" tvg-logo=https://i.imgur.com/ZwMZEKZ.png"group-title="XXX",Dorcel XXX (1080p)
 http://gcdn.zip/live/995210990/721086/276913.m3u8
