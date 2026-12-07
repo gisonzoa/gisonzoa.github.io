@@ -176,7 +176,6 @@ http://gcdn.zip/live/995210990/721086/276914.m3u8
 http://gcdn.zip/live/995210990/721086/276913.m3u8
 #EXTINF:-1 tvg-id="PenthousePassion.us" tvg-logo=https://mihsignvision.fandom.com/wiki/Penthouse_Passion?file=Penthouse_Passion_%282019-.n.v.%29.png" group-title="XXX",Penthouse Passion (1080p)
 http://gcdn.zip/live/995210990/721086/276860.m3u8
-#EXTM3U x-tvg-url="https://epg.pw/api/epg.xml?channel_id=585484
 #EXTINF:-1tvg-id="PenthouseGold.us" tvg-logo=https://static.wikia.nocookie.net/the-fake-logos-of-the-world/images/9/95/Received_725324871911580.webp" group-title="XXX",Penthouse Gold (1080p)
 http://gcdn.zip/live/995210990/721086/276895.m3u8
 #EXTINF:-1 tvg-id="MiamiTV.us" tvg-logo="https://i.imgur.com/esK4CBZ.png" group-title="XXX",Miami TV (720p)
