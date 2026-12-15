@@ -176,8 +176,8 @@ https://59ec5453559f0.streamlock.net/LIVE1/smil:88964/playlist.m3u8?PlaylistM3UC
 https://bdc8100df748400cabc7e133824c8ceb.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-jennylive/playlist.m3u8
 #EXTINF:-1 tvg-id="MiamiTVMexico.us" tvg-logo="https://i.imgur.com/MpQtdTb.png" group-title="XXX",Miami TV Mexico (1080p)
 https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/playlist.m3u8
-#EXTINF:-1 tvg-id="Olala.ru" tvg-logo="https://i.imgur.com/6aOmZs4.png" group-title="XXX",O-la-la! (576p)
-http://travelbitsy.com:8080/live/BluesTV/3826498142/47180.m3u8
+#EXTINF:-1 tvg-id="BabesTV.us" tvg-logo="https://i.imgur.com/XK19a9v.png" group-title="XXX",Babes TV (1080p)
+http://gcdn.zip:80/995210990/721086/276881.m3u8
 #EXTINF:-1 tvg-id="RedlightHD.nl" tvg-logo="https://i.imgur.com/g0QF5IG.png" group-title="XXX",Redlight HD (720p)
 http://travelbitsy.com:8080/live/BluesTV/3826498142/47174.m3u8
 #EXTINF:-1 tvg-id="PinkOTV.it" tvg-logo="https://i.imgur.com/2m6mEte.png" group-title="XXX",Pink'O TV (720p)
